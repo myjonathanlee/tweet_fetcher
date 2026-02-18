@@ -1,0 +1,7 @@
+# Ignore environment files with secrets
+.env
+
+# Ignore Python cache/other temp files
+__pycache__/
+*.pyc
+*.pyo
